@@ -1,0 +1,82 @@
+name: exam_anas
+description: "Eco & Allergy Scanner - แอปสแกนส่วนผสมและประเมินความปลอดภัย"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # ─── สถาปัตยกรรมและ Dependency Injection ───────────────────────────────────
+  get_it: ^8.0.3
+  dartz: ^0.10.1
+
+  # ─── State Management ────────────────────────────────────────────────────────
+  flutter_bloc: ^9.1.1
+  bloc: ^9.0.0
+
+  # ─── Routing ─────────────────────────────────────────────────────────────────
+  auto_route: ^9.3.0
+
+  # ─── Data Models & Code Generation ───────────────────────────────────────────
+  freezed_annotation: ^2.4.4
+  json_annotation: ^4.9.0
+
+  # ─── Networking ──────────────────────────────────────────────────────────────
+  dio: ^5.8.0+1
+  flutter_dotenv: ^5.2.1
+
+  # ─── ฐานข้อมูลและ Local Storage ──────────────────────────────────────────────
+  drift: ^2.23.1
+  sqlite3_flutter_libs: ^0.5.28
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  shared_preferences: ^2.3.5
+  path_provider: ^2.1.5
+  path: ^1.9.0
+
+  # ─── Machine Learning (On-device OCR) ────────────────────────────────────────
+  google_mlkit_text_recognition: ^0.14.0
+  image_picker: ^1.1.2
+
+  # ─── UI & Fonts ───────────────────────────────────────────────────────────────
+  google_fonts: ^6.2.1
+
+  # ─── Utilities ────────────────────────────────────────────────────────────────
+  crypto: ^3.0.6
+  intl: ^0.20.2
+  equatable: ^2.0.7
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+
+  # ─── Linting ──────────────────────────────────────────────────────────────────
+  flutter_lints: ^5.0.0
+
+  # ─── Code Generators ─────────────────────────────────────────────────────────
+  build_runner: ^2.4.14
+  freezed: ^2.5.8
+  json_serializable: ^6.9.0
+  auto_route_generator: ^9.0.0
+  drift_dev: ^2.23.1
+  # hive_generator ไม่จำเป็น — Hive cache ใช้ Box<String> ไม่ต้องการ TypeAdapter
+
+  # ─── Testing ─────────────────────────────────────────────────────────────────
+  mocktail: ^1.0.4
+  bloc_test: ^10.0.0
+flutter:
+  uses-material-design: true
+
+  # ─── Assets ──────────────────────────────────────────────────────────────────
+  assets:
+    - .env
+    - assets/images/
+    - assets/icons/
+
+  # ─── ฟอนต์จาก Google Fonts ถูกโหลดผ่าน Package โดยตรง (ไม่ต้องระบุที่นี่) ──
